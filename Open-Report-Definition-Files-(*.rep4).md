@@ -1,0 +1,1 @@
+A `.rep4` Report Definition File can be opened using the `Open` menu button in the Report Designer.
